@@ -1665,3 +1665,21 @@ AVLtree *deleteAVL(AVLtree *root, int value) {
 }
 
 
+int main () {
+    AVLtree *root = NULL;
+
+    // Insertion de valeurs dans l'arbre AVL
+    int valuesToInsert[] = {30, 20, 40, 10, 25, 35, 50};
+    for (int i = 0; i < sizeof(valuesToInsert)/sizeof(valuesToInsert[0]); i++) {
+        root = insertAVL(root, valuesToInsert[i]);
+    }
+
+    // Suppression d'une valeur
+    root = deleteAVL(root, 20);
+
+    // Affichage de l'arbre après les opérations
+    printf("Arbre AVL après insertion et suppression :\n");
+    // Vous pouvez ajouter une fonction d'affichage pour visualiser l'arbre
+
+    return 0;
+}
