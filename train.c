@@ -1665,3 +1665,7 @@ AVLtree *deleteAVL(AVLtree *root, int value) {
 }
 
 
+int somme (int a, int b) {
+
+    return a+b;
+};
